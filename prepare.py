@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('app/src/main/assets/index.html'); s=p.read_text(); s=s.replace('/boxercise-class-planner/','/assets/'); s=s.replace('</head>','<style>nav{display:flex;flex-wrap:wrap;gap:4px;padding:5px}nav button{padding:7px 9px}header{position:static;padding:10px}main{padding:10px}.station-card{min-width:0}.live-clock{font-size:clamp(3rem,17vw,10rem)}</style></head>'); p.write_text(s)
